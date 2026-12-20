@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;  
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        /* body{
+         background-color:#0B1026;
+        } */
+      #nav {
+  background: #172554;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60px;
+  width: 100%;
+  color: rgb(102, 91, 251);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.h2 {
+  transition: transform 0.5s linear;
+}
+
+.h2:hover {
+  transform: rotate(-10deg);
+}
+
+#nav a {
+  text-decoration: none;
+  color: aliceblue;
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+#nav a:hover {
+  color: rgb(102, 91, 251);
+}
+
+.exp_btn {
+  width: 100px;
+  height: 40px;
+  border-radius: 25px;
+  border: 1px solid rgb(88, 77, 251);
+  font-size: 15px;
+  color: aliceblue;
+  background-color: rgb(88, 77, 251);
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+.exp_btn:hover {
+  background-color: rgb(71, 20, 213);
+  transform: scale(1.2);
+}
+
+                
+       .exp_btn{
+        width: 100px;
+        height: 40px;
+        border-radius: 25px;
+        border: 1px solid rgb(88, 77, 251);
+       
+    
+        font-size: 15px;
+        color: aliceblue;
+        background-color: rgb(88, 77, 251);
+       }
+.container{
+   display: inline-flex;
+   justify-content: space-around;
+   align-items: center;
+   padding-top: 50px;
+     background-color:#0B1026;
+    width: 100vw;
+
+   
+}
+.content{
+   margin-left: 20px;
+   width: 50%;
+}
+h1{
+    color: aliceblue;
+    margin-bottom: 20px;
+    font-size:55px;
+   }
+   h1 span{
+    display: flex;
+    color: rgb(88, 77, 251);
+    /* flex-wrap: wrap; */
+   }
+.container p{
+    color: aliceblue;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    
+ }
+                #gaming-img:hover{
+                   
+                    /* transform: translate(20px,50px);  */
+                    transform: rotate(2deg) scale(1.1) ;
+                    /* transition: scale(2); */
+                    transition: all 0.3s linear;
+                }
+ #gaming-img{
+   box-sizing: border-box;
+    width: 100%;
+    height: 3%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+   padding: 45px;;
+    
+
+ }
+ .start-btn{
+    width: 150px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: rgb(88, 77, 251);
+    color: aliceblue;
+    border: 1px solid rgb(88, 77, 251);
+    font-size: 15px;
+ }
+#container2{
+background-color: #172554;
+height: 100vh; 
+width: 100vw;
+}
+.popgames{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 30px;
+}
+
+.cards_space{
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   padding: 35px;
+
+}  
+.cards{
+               background-color:#162c75;
+               color: aliceblue;
+            display:inline-flex;
+            flex-direction: column;
+            height:240px;
+            width: 225px;
+            margin: 10px;
+            border-radius: 8px;
+            justify-content: space-around;
+            align-items:center
+            
+}  
+                                 .cards:hover{
+                                   transform:rotateY(0.5turn) ;
+                                    transition:transform 1000ms;
+                                 }
+
+ #container3{
+   background-color: #0B1026;
+   /* height:1000px; */
+   
+ }                      
+ 
+ .charcards{
+    background-color:#162c75;
+               color: aliceblue;
+            display:inline-flex;
+            flex-direction: column;
+            height:240px;
+            width: 225px;
+            margin: 10px;
+            border-radius: 8px;
+            justify-content: space-around;
+            align-items:center
+ }
+                  .charcards:hover{
+                      transform:scale(1.1) ;
+                      transition: transform 0.7s;
+                     
+                  }
+ #container4{
+   background:linear-gradient( to right, rgb(88, 77, 251),rgb(59, 46, 247),rgb(37, 22, 248)) ;
+   display:flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   margin:50px;
+   padding: 30px;
+   border-radius:10px;
+   height:200px;
+   gap:10px;
+   color:aliceblue;
+   
+   
+ }
+ #off{
+   background-color: rgb(251, 255, 0);
+   border: 2px solid rgb(251, 255, 0);
+   border-radius:40px;
+   height: 55px;
+   width: 70px;
+   /* font-weight:2px; */
+ }
+               #container4:hover{
+                   transform:scale(1.05) ;
+                      transition: transform 0.7s;
+               }
+
+.footer{
+   background-color: #162c75;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   padding:40px 20px;
+   color:aliceblue;
+}
+.brand{
+   font-size:1.4rem;
+   font-weight:bold;
+   /* margin-bottom:6px; */
+}
+.links a{
+   color:rgb(88, 77, 251);
+   text-decoration: none;
+   margin:0 12px;
+   font-size:1rem;
+}
+footer p{
+   color:#97b1f8;
+}
+.line{
+   color:#e0e4f0;
+   margin:0 0 22px 0;
+}
+
+
+
+
+
+
+
+
+
+
+/* Hero Banner */
+.contact-banner {
+  background-color: #4f46e5;
+  text-align: center;
+  padding: 60px 20px;
+  color: #ffffff;
+}
+
+.contact-banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-banner p {
+  font-size: 15px;
+  color: #e0e7ff;
+}
+
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.card > p {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Left Card Details */
+.info-group {
+  margin-bottom: 20px;
+}
+
+.info-group h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #f8fafc;
+}
+
+.info-group p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Right Card Form */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #e2e8f0;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #cbd5e1;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.submit-btn:hover {
+  background-color: #4f46e5;
+}
+.charcards img {
+  width: 130px;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+.achievements-section {
+  background-color: #161d31;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 45px;
+  font-weight: 600;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.achievement-card {
+  background-color: #1f2943;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.stat-label {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #e2e8f0;
+}
+
+.stat-desc {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+.events-section {
+  background-color: #161d31;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 45px;
+  font-weight: 600;
+}
+
+.table-container {
+  max-width: 900px;
+  margin: 0 auto;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1f2943;
+  margin-bottom: 100px;
+}
+
+.events-table thead {
+  background-color: #5b54e8;
+}
+
+.events-table th,
+.events-table td {
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.events-table th {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.events-table td {
+  color: #e2e8f0;
+  border-bottom: 1px solid #2b3859;
+}
+
+.events-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.events-table tbody tr:hover {
+  background-color: #263252;
+}
+
+
+
+.animations-section {
+    background: #17163d;
+    padding: 60px 8%;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.animations-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #c5c4e8;
+    margin-bottom: 40px;
+}
+
+.animations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.animation-card {
+    background: #303f8c;
+    padding: 35px 20px;
+    border-radius: 12px;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animation-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(110, 80, 255, 0.3);
+}
+
+.animation-card h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.animation-card p {
+    color: #e0e0f5;
+    line-height: 1.6;
+}
+
+.bounce-icon {
+    font-size: 40px;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.rotate-icon {
+    font-size: 45px;
+    animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.glow-text {
+    font-size: 30px;
+    color: #9d82ff;
+    animation: glow 1.5s infinite alternate;
+}
+
+
+
+.ball-container {
+    width: 200px;
+    height: 40px;
+    background: #4659a5;
+    border-radius: 30px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.moving-ball {
+    width: 30px;
+    height: 30px;
+    background: #a18aff;
+    border-radius: 50%;
+    animation: moveBall 2s infinite alternate ease-in-out;
+}
+
+@keyframes moveBall {
+    from {
+        transform: translate(0);
+    }
+    to {
+        transform: translate(160px);
+    }
+}
+
+.pulse-circle {
+    width: 65px;
+    height: 65px;
+    background: #7955ff;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+.hover-button {
+    background: #7955ff;
+    color: white;
+    border: none;
+    padding: 18px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.hover-button:hover {
+    transform: perspective(300px) rotateY(25deg) scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .animations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .animations-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cards img{
+ 
+  width: 130px;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+    </style>
+</head>
+<header>
+  <div id="nav">
+    <h2 class="h2">🎮 GameZone</h2>
+    <nav>
+      <a href="#container">Home</a>
+      <a href="#games">Games</a>
+      <a href="#animations">Animations</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#players">Players</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="exp_btn">Explore</button>
+  </div>
+</header>
+
+
+    <section class="container">
+        <div class="content">
+        <h1>Enter The <span>Gaming World</span> </h1>
+        <p>Discover exciting adventures, explore new worlds and challenge <br>yourself with amazing games. Your next adventure starts here!</p>
+
+        <button class="start-btn">Start Exploring →</button>
+         </div>
+         <div class="content">
+            <img id="gaming-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="GameZone Gaming Setup">
+         </div>
+    </section>
+
+ <section id="container2">
+  <h1 class="popgames">Popular <span>Games</span></h1>
+
+    <div class="cards_space">
+    <div class="cards">
+     <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=600" alt="Cyber Adventure">
+      <h4>Cyber Adventure</h4>
+      <p>Action | Adventure</p>
+    </div>
+
+    <div class="cards">
+     <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600" alt="Speed Racer">
+      <h4>Speed Racer</h4>
+      <p>Racing | Sports</p>
+    </div>
+
+    <div class="cards">
+     <img src="https://images.unsplash.com/photo-1603481546238-487240415921?w=600" alt="Space Warrior">
+      <h4>Space Warrior</h4>
+      <p>Action | Sci-Fi</p>
+    </div>
+  </div>
+ </section>
+
+<section id="container3">
+   <h1 class="popgames">
+      Choose Your <span> Character</span>
+   </h1>
+<div class="cards_space">
+
+   <div class="charcards">
+     
+       <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=500" alt="Cyber Ninja">
+      <h4>Cyber Ninja</h4>
+      <p>Power: Speed</p>
+     • Select Character
+    </div>
+
+    <div class="charcards">
+      
+      <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500" alt="Dark Knight">
+
+      <h4>Dark Knight</h4>
+      <p>Power: Strength</p>
+      • Select Character
+    </div>
+
+    <div class="charcards">
+     
+     <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Space Warrior">
+      <h4>Space Wrrior</h4>
+      <p>Power: Energy</p>
+      • Select Character
+    </div>
+
+   </div>
+   <div id="container4">
+      <button id="off">30% OFF</button>
+      <h2>Level Up Your Gaming!</h2>
+      <p>Get exclusive offers and explore your next adventure.</p>
+      <button class="start-btn">Explore Games →</button>
+   </div>
+</div>
+
+<section class="contact-banner">
+   <h1>Gaming Tournaments</h1>
+   <p>Participate in exciting gaming competitions.</p>
+</section>
+<section class="events-section" id="tournaments">
+  
+    <h1 class="popgames">
+      Upcomming<span>  Events</span>
+      </section>
+  <div class="table-container">
+    <table class="events-table">
+      <thead>
+        <tr>
+          <th>Sr. No.</th>
+          <th>Tournament</th>
+          <th>Game</th>
+          <th>Date</th>
+          <th>Entry Fee</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Battle Championship</td>
+          <td>Cyber Adventure</td>
+          <td>20 January</td>
+          <td>₹200</td>
+          <td>Open</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Speed Challenge</td>
+          <td>Speed Racer</td>
+          <td>25 January</td>
+          <td>₹150</td>
+          <td>Open</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Space Warriors Cup</td>
+          <td>Space Warrior</td>
+          <td>30 January</td>
+          <td>₹250</td>
+          <td>Coming Soon</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+<section class="animations-section" id="animations">
+
+    <h1 class="popgames">Explore<span>Animations</span></h1>
+    <p class="section-subtitle">Watch different CSS animation effects.</p>
+
+    <div class="animations-grid">
+
+        <div class="animation-card">
+            <h3>Bouncing Character</h3>
+            <div class="bounce-icon">🎮</div>
+            <p>Uses keyframes to move up and down.</p>
+        </div>
+
+        <div class="animation-card">
+            <h3>Rotating Object</h3>
+            <div class="rotate-icon">⚙</div>
+            <p>Uses rotate() to create circular movement.</p>
+        </div>
+
+        <div class="animation-card">
+            <h3>Glowing Text</h3>
+            <div class="glow-text">GAME ON!</div>
+            <p>Uses text-shadow to create a glowing effect.</p>
+        </div>
+
+        <div class="animation-card">
+            <h3>Moving Ball</h3>
+            <div class="ball-container">
+                <div class="moving-ball"></div>
+            </div>
+            <p>Uses keyframes to move horizontally.</p>
+        </div>
+
+        <div class="animation-card">
+            <h3>Pulse Effect</h3>
+            <div class="pulse-circle"></div>
+            <p>Uses scale() to increase and decrease size.</p>
+        </div>
+
+        <div class="animation-card">
+            <h3>3D Hover Effect</h3>
+            <button class="hover-button">Hover Me</button>
+            <p>Uses rotateY() on hover.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="contact" class="contact-banner">
+   <h1>Meet Our Players</h1>
+   <p>Discover the gaming community and its talented players.</p>
+</section>
+
+<main class="contact-container">
+    <h1 class="popgames">
+      Featured <span> Players</span>
+</main>
+<div class="cards_space">
+
+  <div class="charcards">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQFd2YooAAwSL41dcWOwpBD4RZpfYSeTguWk5VZYlvhQ&s=10" alt="Alex Morgan">
+    <h4>Alex Morgan</h4>
+    <p>Game: Cyber Adventure</p>
+    <p>Rank: Pro Player</p>
+  </div>
+
+  <div class="charcards">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN9in34g59GsFrdaoXOJMTb0-3K0n3gTGq-A3BCPzsIQ&s=10" alt="Ryan Smith">
+    <h4>Ryan Smith</h4>
+    <p>Game: Speed Racer</p>
+    <p>Rank: Expert</p>
+  </div>
+
+  <div class="charcards">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQggNzEoLuDcCaYec4tlAkFyoOTtdIjSXEEYKiy5VqXcA&s=10" alt="Sophia Lee">
+    <h4>Sophia Lee</h4>
+    <p>Game: Space Warrior</p>
+    <p>Rank: Champion</p>
+  </div>
+
+</div>
+
+
+
+<section class="achievements-section" id="players">
+  <h2 class="section-title">Player Achievements</h2>
+  <div class="cards-container">
+    <div class="achievement-card">
+      <h3 class="stat-number">25+</h3>
+      <h4 class="stat-label">Gaming Events</h4>
+      <p class="stat-desc">Exciting competitions hosted.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3 class="stat-number">500+</h3>
+      <h4 class="stat-label">Registered Players</h4>
+      <p class="stat-desc">Players in our gaming community.</p>
+    </div>
+
+    <div class="achievement-card">
+      <h3 class="stat-number">100+</h3>
+      <h4 class="stat-label">Winners</h4>
+      <p class="stat-desc">Players who have won competitions.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="contact-banner">
+  <h1>Contact GameZone</h1>
+  <p>Have a question? Send us a message.</p>
+ 
+</section>
+
+
+
+
+
+
+
+
+<main class="contact-container">
+  
+
+  <div class="card">
+    <h2>Get in Touch</h2>
+    <p>We would love to hear from you. Contact us for gaming events, registrations and general enquiries.</p>
+
+    <div class="info-group">
+      <h3>Email</h3>
+      <p>support@gamezone.com</p>
+    </div>
+
+    <div class="info-group">
+      <h3>Phone</h3>
+      <p>+91 98765 43210</p>
+    </div>
+
+    <div class="info-group">
+      <h3>Address</h3>
+      <p>GameZone Gaming Community, India</p>
+    </div>
+  </div>
+
+
+  <div class="card">
+    <h2>Send a Message</h2>
+    <form action="#">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <select id="subject">
+          <option value="general">General Enquiry</option>
+          <option value="tournaments">Tournament Registration</option>
+          <option value="support">Technical Support</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Write your message here" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+   <div class="brand">
+      <span class="brand-icon">🎮</span>
+      <h class="name">GameZone</h>
+
+   </div>
+   <p class="line">Play More. Explore More. Enjoy More.</p>
+   <div class="links">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+   </div>
+   <p>© 2026 GameZone. All Rights Reserved.</p>
+</footer>
+</section>
+
+
+
+
+   
+    
+
+<body>
+    
+
+</body>
+</html>
